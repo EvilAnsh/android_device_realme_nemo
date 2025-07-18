@@ -56,8 +56,6 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace('/my_product', '/product'),
     'system_ext/lib64/libimsma.so': blob_fixup()
         .replace_needed('libsink.so', 'libsink-mtk.so'),
-    'system_ext/lib64/libsource.so': blob_fixup()
-        .add_needed('libui_shim.so'),
     ('vendor/lib/libnvram.so',
     'vendor/lib/libsysenv.so',
     'vendor/lib64/libnvram.so',
