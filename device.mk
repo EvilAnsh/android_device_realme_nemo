@@ -49,10 +49,6 @@ PRODUCT_PACKAGES += \
 # Blur
 TARGET_ENABLE_BLUR := true
 
-# ConfigStore
-PRODUCT_PACKAGES += \
-    disable_configstore
-
 # Doze
 PRODUCT_PACKAGES += \
     OplusDoze
