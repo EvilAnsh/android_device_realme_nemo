@@ -281,7 +281,6 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/mediatek \
     hardware/mediatek/libaedv \
     hardware/mediatek/libmtkperf_client \
-    hardware/mediatek/wlan/wifi_hal \
     hardware/lineage/interfaces/power-libperfmgr \
     $(LOCAL_PATH)
 
@@ -322,9 +321,12 @@ PRODUCT_PACKAGES += \
 $(call inherit-product, packages/apps/ViPER4AndroidFX/config.mk)
 
 # Wi-Fi
+$(call soong_config_set_bool,mediatek_wifi_hal,use_pre_u_qpr2_struct,true)
+
 PRODUCT_PACKAGES += \
     TetheringConfigOverlayNemo \
     WifiOverlayNemo \
+    libwifi-hal-wrapper \
     hostapd \
     wlan_assistant \
     wpa_supplicant \
