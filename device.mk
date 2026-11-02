@@ -104,6 +104,7 @@ PRODUCT_PACKAGES += \
     init.connectivity.rc \
     init_connectivity.rc \
     init.modem.rc \
+    init.mt6785.power.rc \
     init.mt6785.rc \
     init.mt6785.usb.rc \
     init.project.rc \
