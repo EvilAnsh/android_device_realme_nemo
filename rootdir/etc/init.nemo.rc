@@ -9,9 +9,6 @@ on early-boot
     mkdir /data/vendor/multimedia 0775 system system
 
 on fs
-    mount_all /vendor/etc/fstab.mt6785 --early
-    mount_all /vendor/etc/fstab.mt6785 --late
-
     # Update touchpanel firmware in case we ship newer firmware in /odm
     write /proc/touchpanel/tp_fw_update 0
 
